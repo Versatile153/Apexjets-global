@@ -1,0 +1,1 @@
+[27-Feb-2025 15:32:16 UTC] PHP Fatal error:  Cannot use App\Http\Controllers\HotelController as HotelController because the name is already in use in /home/apexgnoa/Apexjet/routes/web.php on line 204
